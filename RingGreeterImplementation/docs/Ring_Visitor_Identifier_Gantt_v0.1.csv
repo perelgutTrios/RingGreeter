@@ -1,0 +1,7 @@
+Task,Start,Finish,Duration_days
+Phase 0 — Initiation & Setup,2025-10-20,2025-10-24,5
+Phase 1 — Backend Foundation (AWS),2025-10-25,2025-10-31,7
+Phase 2 — iOS App Foundation,2025-11-01,2025-11-06,6
+Phase 3 — Integration & Flows,2025-11-07,2025-11-12,6
+"Phase 4 — Privacy, Security & Hardening",2025-11-13,2025-11-17,5
+"Phase 5 — UAT, Pilot & Launch",2025-11-18,2025-11-22,5

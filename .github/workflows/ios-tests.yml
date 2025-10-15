@@ -1,0 +1,14 @@
+name: iOS Unit Tests (Placeholder)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ios-tests:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Note
+        run: |
+          echo "This is a placeholder. Wire into your Xcode project test target once the project is created."
+          echo "Place AppDelegateTests.swift into the Xcode test target and add an xcodebuild test step here."

@@ -1,0 +1,80 @@
+{
+  "info": {
+    "_postman_id": "d2b0f3b0-0000-4000-8000-aaaaaaaaaaaa",
+    "name": "Ring Visitor Identifier API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/health",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Simulate Event",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/simulate-event",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "simulate-event"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Enroll (missing name -> 400)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/enroll",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "enroll"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080"
+    }
+  ]
+}

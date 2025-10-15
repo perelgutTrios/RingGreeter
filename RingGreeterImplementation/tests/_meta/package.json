@@ -1,0 +1,16 @@
+{
+  "name": "ring-visitor-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:unit": "vitest run tests/backend/unit",
+    "test:integration": "vitest run tests/backend/integration",
+    "test:functional": "vitest run tests/backend/functional"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "tsx": "^4.15.7",
+    "supertest": "^7.1.1",
+    "axios": "^1.7.7"
+  }
+}
